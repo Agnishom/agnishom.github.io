@@ -9,3 +9,8 @@ _site
 Gemfile.lock
 vendor
 
+.envrc
+.direnv
+
+# nix/Gemfile.lock is used by the nix flake (CI resolves gems fresh)
+!nix/Gemfile.lock

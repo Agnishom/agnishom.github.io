@@ -68,7 +68,7 @@ wikidata_id: # your wikidata id
 dblp_url: https://dblp.org/pid/249/5490.html # your DBLP profile url
 stackoverflow_id: 1955231 #your stackoverflow id
 
-rss_icon: false
+rss_icon: true
 
 contact_note: >
   The best way to reach me is by email.
